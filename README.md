@@ -60,7 +60,7 @@ Performance and reliability improvements for an online learning platform with qu
 
 `PHP · WordPress · MySQL · JavaScript · Codeception`
 
-Portfolio
+## Portfolio
 
 Public projects and products you can explore directly.
 
@@ -68,18 +68,17 @@ Public projects and products you can explore directly.
 
 AI-powered resume builder that turns career information into structured resumes, adapts content for job descriptions, and generates professional documents.
 
-`Laravel · React · AI Workflows · Queues · PDF Generation`
-
 **Live:** [cvgo.work](https://cvgo.work)
 
+`Laravel · React · AI Workflows · Queues · PDF Generation`
 
 ### [Geno Wiki →](https://genowiki.com)
 
 Research and education platform for exploring raw DNA data and connecting genetic variants with structured public research information.
 
-`Laravel · Data Processing · Background Jobs · Research Data`
-
 **Live:** [genowiki.com](https://genowiki.com)
+
+`Laravel · Data Processing · Background Jobs · Research Data`
 
 ## What I care about
 
