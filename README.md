@@ -40,6 +40,7 @@ Git · GitLab · Composer · PHPUnit · Codeception · xDebug
 Claude Code · Cursor · Codex
 
 ## Selected Projects
+Selected commercial projects are covered by NDA, so client and company details are intentionally omitted.
 
 ### Healthcare Enrollment & PDF Automation Platform
 
@@ -58,6 +59,27 @@ System for processing and validating work reports, analyzing team efficiency, an
 Performance and reliability improvements for an online learning platform with quizzes, payments, and automated certificate generation.
 
 `PHP · WordPress · MySQL · JavaScript · Codeception`
+
+Portfolio
+
+Public projects and products you can explore directly.
+
+### [CV Go →](https://cvgo.work)
+
+AI-powered resume builder that turns career information into structured resumes, adapts content for job descriptions, and generates professional documents.
+
+`Laravel · React · AI Workflows · Queues · PDF Generation`
+
+**Live:** [cvgo.work](https://cvgo.work)
+
+
+### [Geno Wiki →](https://genowiki.com)
+
+Research and education platform for exploring raw DNA data and connecting genetic variants with structured public research information.
+
+`Laravel · Data Processing · Background Jobs · Research Data`
+
+**Live:** [genowiki.com](https://genowiki.com)
 
 ## What I care about
 
